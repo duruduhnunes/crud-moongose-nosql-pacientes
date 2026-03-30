@@ -1,0 +1,7 @@
+services:
+  mongo:
+    image: mongo:latest
+    container_name: mongoose-mongo
+    ports:
+      - "27017:27017"
+ 
